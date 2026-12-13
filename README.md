@@ -257,6 +257,6 @@ site root, without rebuilding anything.
 
 ## License
 
-The orchestration code is MIT-licensed ([LICENSE](LICENSE)). The three upstream
+The original orchestration code and documentation are MIT-licensed ([LICENSE](LICENSE)); see [license scope](LICENSE_SCOPE.md). The three upstream
 projects, their corpora, the embedded Python/Pyodide runtime and other resources
 keep their own licenses. See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
