@@ -1,5 +1,21 @@
 # Advanced MPLPB — JavaScript project API hub
 
+## Start here and how this tool fits
+
+**Use this for:** Try several project APIs in one browser workspace. Browser-local project API hub and evidence console.
+
+**Start here:** [Open the browser site](https://mitchell-d00.github.io/Advanced-MPLPB-Provenance-Gated-Refusal-Ledger/). Example: Open the project API hub, run a bundled smoke check and inspect the evidence report.
+
+**Requires:** A browser. The hub bundles its selected engines; deployment probes are separate online actions.
+
+**Relationship to Combined MPLPB:** A separately deployed hub bundles a pinned Combined engine alongside calculator and pendulum APIs. Combined also retains its own Advanced-mode history; the repositories and releases are separate.
+
+[Combined MPLPB](https://github.com/mitchell-d00/Combined-MPLPB-A-closed-local-ledger-of-pages-that-answers-only-from-those-pages) · [This tool in Nabu](https://nabu-observation-index.games-inc-5395.chatgpt.site/projects/advanced-mplpb-provenance-gated-refusal-ledger/) · [Choose a tool by task](https://nabu-observation-index.games-inc-5395.chatgpt.site/tools/)
+
+Choose this entry with its own prerequisites, version and evidence. Catalog links
+do not make every feature a dependency of Combined or transfer test results
+between products.
+
 **Version 0.3.0 · project API hub · provenance-gated console**
 
 **[Open Advanced MPLPB](https://mitchell-d00.github.io/Advanced-MPLPB-Provenance-Gated-Refusal-Ledger/)**: it runs entirely in your browser, with no account, API key or server.
